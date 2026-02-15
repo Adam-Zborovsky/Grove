@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grove Onboarding: Seed Selection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#059467",
+                        "background-light": "#FEFDF8", // Using the specific requested warm off-white
+                        "background-dark": "#0f231d",
+                        "brand-purple": "#8B5CF6",
+                        "brand-indigo": "#6366F1",
+                        "brand-blue": "#3B82F6",
+                        "brand-pink": "#EC4899",
+                        "brand-amber": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "serif": ["DM Serif Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .ios-notch-padding {
+            padding-top: env(safe-area-inset-top, 48px);
+        }
+        .ios-bottom-padding {
+            padding-bottom: env(safe-area-inset-bottom, 34px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#1C1917] dark:text-gray-100 min-h-screen flex flex-col">
+<!-- Header Section -->
+<header class="ios-notch-padding px-6 pt-12 pb-8 text-center">
+<h1 class="font-serif text-[28px] leading-tight text-[#1C1917] dark:text-white mb-2">
+            What do you want to grow?
+        </h1>
+<p class="font-display text-[14px] text-[#57534E] dark:text-gray-400">
+            Choose the areas of life you want to nurture...
+        </p>
+</header>
+<!-- Selection Grid -->
+<main class="flex-grow px-6 pb-24">
+<div class="grid grid-cols-2 gap-4 max-w-[360px] mx-auto">
+<!-- BODY Card (Selected) -->
+<button class="flex flex-col items-start p-4 bg-[#D1FAE5] border-2 border-primary rounded-lg text-left transition-all active:scale-95 h-full">
+<div class="bg-primary/20 p-2 rounded-full mb-3">
+<span class="material-icons-round text-primary text-2xl">park</span>
+</div>
+<h3 class="font-bold text-xs tracking-wider text-primary mb-1 uppercase">BODY</h3>
+<p class="text-[13px] text-primary/80 leading-snug">Physical health &amp; vitality</p>
+<div class="mt-auto pt-2 self-end">
+<span class="material-icons-round text-primary text-sm">check_circle</span>
+</div>
+</button>
+<!-- MIND Card (Selected) -->
+<button class="flex flex-col items-start p-4 bg-[#EDE9FE] border-2 border-brand-purple rounded-lg text-left transition-all active:scale-95 h-full">
+<div class="bg-brand-purple/20 p-2 rounded-full mb-3">
+<span class="material-icons-round text-brand-purple text-2xl">psychology</span>
+</div>
+<h3 class="font-bold text-xs tracking-wider text-brand-purple mb-1 uppercase">MIND</h3>
+<p class="text-[13px] text-brand-purple/80 leading-snug">Clarity and inner peace</p>
+<div class="mt-auto pt-2 self-end">
+<span class="material-icons-round text-brand-purple text-sm">check_circle</span>
+</div>
+</button>
+<!-- REST Card (Selected) -->
+<button class="flex flex-col items-start p-4 bg-[#E0E7FF] border-2 border-brand-indigo rounded-lg text-left transition-all active:scale-95 h-full">
+<div class="bg-brand-indigo/20 p-2 rounded-full mb-3">
+<span class="material-icons-round text-brand-indigo text-2xl">nights_stay</span>
+</div>
+<h3 class="font-bold text-xs tracking-wider text-brand-indigo mb-1 uppercase">REST</h3>
+<p class="text-[13px] text-brand-indigo/80 leading-snug">Sleep and recovery</p>
+<div class="mt-auto pt-2 self-end">
+<span class="material-icons-round text-brand-indigo text-sm">check_circle</span>
+</div>
+</button>
+<!-- LEARN Card (Unselected) -->
+<button class="flex flex-col items-start p-4 bg-white dark:bg-gray-800/50 border border-[#E7E5E4] dark:border-gray-700 rounded-lg text-left transition-all active:scale-95 h-full">
+<div class="bg-gray-100 dark:bg-gray-700 p-2 rounded-full mb-3">
+<span class="material-icons-round text-gray-400 text-2xl">auto_stories</span>
+</div>
+<h3 class="font-bold text-xs tracking-wider text-[#57534E] dark:text-gray-300 mb-1 uppercase">LEARN</h3>
+<p class="text-[13px] text-[#78716C] dark:text-gray-400 leading-snug">New skills &amp; wisdom</p>
+</button>
+<!-- CONNECT Card (Unselected) -->
+<button class="flex flex-col items-start p-4 bg-white dark:bg-gray-800/50 border border-[#E7E5E4] dark:border-gray-700 rounded-lg text-left transition-all active:scale-95 h-full">
+<div class="bg-gray-100 dark:bg-gray-700 p-2 rounded-full mb-3">
+<span class="material-icons-round text-gray-400 text-2xl">diversity_1</span>
+</div>
+<h3 class="font-bold text-xs tracking-wider text-[#57534E] dark:text-gray-300 mb-1 uppercase">CONNECT</h3>
+<p class="text-[13px] text-[#78716C] dark:text-gray-400 leading-snug">Relationships &amp; love</p>
+</button>
+<!-- CREATE Card (Unselected) -->
+<button class="flex flex-col items-start p-4 bg-white dark:bg-gray-800/50 border border-[#E7E5E4] dark:border-gray-700 rounded-lg text-left transition-all active:scale-95 h-full">
+<div class="bg-gray-100 dark:bg-gray-700 p-2 rounded-full mb-3">
+<span class="material-icons-round text-gray-400 text-2xl">palette</span>
+</div>
+<h3 class="font-bold text-xs tracking-wider text-[#57534E] dark:text-gray-300 mb-1 uppercase">CREATE</h3>
+<p class="text-[13px] text-[#78716C] dark:text-gray-400 leading-snug">Expression &amp; flow</p>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Area -->
+<footer class="ios-bottom-padding fixed bottom-0 left-0 right-0 px-6 pb-6 bg-gradient-to-t from-background-light via-background-light to-transparent dark:from-background-dark dark:via-background-dark">
+<!-- Progress Indicators -->
+<div class="flex justify-center gap-2 mb-6">
+<div class="h-1.5 w-1.5 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+<div class="h-1.5 w-6 rounded-full bg-primary"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+</div>
+<!-- Continue Button -->
+<button class="w-full bg-primary hover:bg-opacity-90 active:scale-[0.98] transition-all h-[52px] rounded-full text-white font-semibold text-lg shadow-lg shadow-primary/20">
+            Continue
+        </button>
+</footer>
+<!-- Aesthetic Decorative Plant Image (Subtle Background) -->
+<div class="fixed top-1/2 -right-12 opacity-[0.03] pointer-events-none transform -translate-y-1/2 dark:opacity-[0.05]">
+<img alt="" class="w-64" data-alt="Abstract minimalist line drawing of a plant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYy3tiwk9fnFMoWRbZPTgVCAIC2oKxds5fY2fk6VTDwWE5-GiPJQ2nOI6x_JEMueM6g8UpoxDCLFXIwutCYozAb9p7Ds2IA6x2RpGZsBJpcvxWpjhL7dCKrScdaUgmYsIb19eox2Cphy4oTHI7d9ytzqBKNpjARwNbrdB0LIUrpZpwlRPeyezfe80SeuHuub5lGhLf0oYo_RbqhKBm9RBzAa5L2ECxoXiZtjWPZezLSEmL9Mxvr568wGIhSKCi-xgngBqxohcqUTq_"/>
+</div>
+</body></html>

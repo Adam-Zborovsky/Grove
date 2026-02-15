@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Body Plant Progress Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#059432",
+                        "primary-dark": "#064E3B",
+                        "primary-medium": "#059669",
+                        "primary-light": "#34D399",
+                        "background-light": "#FEFDF8",
+                        "background-dark": "#0f2315",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"],
+                        "serif": ["DM Serif Display"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .health-ring {
+            transform: rotate(-90deg);
+        }
+        .health-ring-circle {
+            stroke-dasharray: 628.3; /* 2 * PI * 100 */
+            stroke-dashoffset: 138.2; /* 78% filled: 628.3 * (1 - 0.78) */
+            stroke-linecap: round;
+        }
+        .area-chart-gradient {
+            background: linear-gradient(180deg, rgba(5, 148, 50, 0.2) 0%, rgba(5, 148, 50, 0) 100%);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-100 min-h-screen">
+<!-- Header -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 py-4 flex items-center justify-between">
+<button class="p-2 -ml-2 text-slate-600 dark:text-slate-400">
+<span class="material-icons">chevron_left</span>
+</button>
+<h1 class="text-[17px] font-semibold tracking-tight">Body</h1>
+<button class="p-2 -mr-2 text-slate-600 dark:text-slate-400">
+<span class="material-icons">more_horiz</span>
+</button>
+</header>
+<main class="pt-20 pb-12 px-6">
+<!-- Hero Section: Oak Tree and Health Ring -->
+<section class="flex flex-col items-center justify-center py-8 relative">
+<!-- Sunbeams Effect -->
+<div class="absolute top-10 left-1/2 -translate-x-1/2 w-72 h-72 opacity-30 pointer-events-none">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-1 h-80 bg-gradient-to-b from-yellow-300 to-transparent rotate-0"></div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-1 h-80 bg-gradient-to-b from-yellow-300 to-transparent rotate-45"></div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-1 h-80 bg-gradient-to-b from-yellow-300 to-transparent rotate-90"></div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-1 h-80 bg-gradient-to-b from-yellow-300 to-transparent -rotate-45"></div>
+</div>
+<div class="relative w-[200px] h-[200px] flex items-center justify-center">
+<!-- Health Ring SVG -->
+<svg class="health-ring absolute top-0 left-0" height="200" viewbox="0 0 220 220" width="200">
+<circle class="text-primary/10 dark:text-white/5" cx="110" cy="110" fill="none" r="100" stroke="currentColor" stroke-width="12"></circle>
+<circle class="health-ring-circle" cx="110" cy="110" fill="none" r="100" stroke="#059432" stroke-width="12"></circle>
+</svg>
+<!-- Tree Illustration -->
+<div class="z-10 relative flex flex-col items-center">
+<img alt="Oak Tree" class="w-32 h-40 object-contain drop-shadow-xl" data-alt="Detailed green oak tree with golden sunbeams" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoyrRBqOsSUG0cLhicquzAg84oz485I8rAY6lL5HgI1NAwQxCFpnKN7OAeYRIhec3xvEpHSYBA5DW6kpUG6pBD78_1QvmuQN3Ka41VHG75DaftUNLQC0kO8NnG2QBa1OQVVzB-wOq75yihN2iqQygffyG1xx5PPfb8FE6zkHsE-F6Ig6K5ACKHHsTJh2duuCkeUnyf5oj0y0EDgv9dWbofK-JudbJi3bXG-dBDZwszYVfPwu2rZ2wtMIWlpDBdBAtnjGuJpr8tRg69"/>
+<div class="absolute -bottom-4 w-24 h-4 bg-primary-dark/20 rounded-full blur-md"></div>
+</div>
+</div>
+<!-- Stats Overlay -->
+<div class="mt-8 text-center">
+<span class="text-primary font-bold tracking-widest text-xs uppercase block mb-1">Thriving</span>
+<h2 class="text-2xl font-serif text-primary-dark dark:text-primary-light">Level 12 Oak</h2>
+</div>
+</section>
+<!-- Growth Timeline -->
+<section class="mt-8">
+<div class="flex justify-between items-end px-2">
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 h-10 opacity-40 bg-primary/20 rounded-t-lg"></div>
+<span class="text-[10px] font-medium text-slate-400">MON</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 h-12 opacity-50 bg-primary/30 rounded-t-lg"></div>
+<span class="text-[10px] font-medium text-slate-400">TUE</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 h-14 opacity-60 bg-primary/40 rounded-t-lg"></div>
+<span class="text-[10px] font-medium text-slate-400">WED</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-20 bg-primary rounded-t-lg shadow-lg shadow-primary/20 relative">
+<div class="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-yellow-400 rounded-full"></div>
+</div>
+<span class="text-[10px] font-bold text-primary">THU</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 h-8 opacity-20 bg-slate-300 dark:bg-white/10 rounded-t-lg border-t border-slate-200"></div>
+<span class="text-[10px] font-medium text-slate-400">FRI</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 h-8 opacity-20 bg-slate-300 dark:bg-white/10 rounded-t-lg border-t border-slate-200"></div>
+<span class="text-[10px] font-medium text-slate-400">SAT</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 h-8 opacity-20 bg-slate-300 dark:bg-white/10 rounded-t-lg border-t border-slate-200"></div>
+<span class="text-[10px] font-medium text-slate-400">SUN</span>
+</div>
+</div>
+</section>
+<!-- Area Chart -->
+<section class="mt-12">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-sm font-semibold text-slate-600 dark:text-slate-400">This Week's Growth</h3>
+<span class="text-xs font-medium text-primary bg-primary/10 px-2 py-1 rounded-full">+48 points</span>
+</div>
+<div class="relative h-32 w-full overflow-hidden rounded-xl border border-primary/5 bg-primary/5">
+<svg class="absolute bottom-0 left-0 w-full h-full" preserveaspectratio="none" viewbox="0 0 100 100">
+<path d="M0,100 L0,80 Q15,70 25,75 T50,45 T75,60 T100,20 L100,100 Z" fill="url(#chart-grad)"></path>
+<path d="M0,80 Q15,70 25,75 T50,45 T75,60 T100,20" fill="none" stroke="#059432" stroke-width="2"></path>
+<defs>
+<lineargradient id="chart-grad" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" style="stop-color:#059432;stop-opacity:0.2"></stop>
+<stop offset="100%" style="stop-color:#059432;stop-opacity:0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<div class="absolute left-[75%] top-1/2 -translate-y-1/2 flex flex-col items-center">
+<div class="w-2 h-2 bg-primary border-2 border-white dark:border-background-dark rounded-full"></div>
+<div class="bg-primary px-2 py-0.5 rounded text-[8px] text-white mt-1 shadow-sm">Current</div>
+</div>
+</div>
+</section>
+<!-- Activities List -->
+<section class="mt-12">
+<h3 class="text-sm font-semibold text-slate-600 dark:text-slate-400 mb-4">Recent Activities</h3>
+<div class="space-y-3">
+<!-- Activity Item -->
+<div class="flex items-center justify-between p-4 bg-white dark:bg-white/5 rounded-xl shadow-sm border border-slate-100 dark:border-white/5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center">
+<span class="material-icons text-blue-500 text-sm">directions_run</span>
+</div>
+<div>
+<p class="font-semibold text-sm">Morning Run</p>
+<p class="text-xs text-slate-500">3.2 miles • 24m</p>
+</div>
+</div>
+<div class="bg-primary/10 px-3 py-1 rounded-full">
+<span class="text-primary font-bold text-xs">+12 growth</span>
+</div>
+</div>
+<!-- Activity Item -->
+<div class="flex items-center justify-between p-4 bg-white dark:bg-white/5 rounded-xl shadow-sm border border-slate-100 dark:border-white/5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-orange-50 dark:bg-orange-900/20 flex items-center justify-center">
+<span class="material-icons text-orange-500 text-sm">self_improvement</span>
+</div>
+<div>
+<p class="font-semibold text-sm">Sun Salutation</p>
+<p class="text-xs text-slate-500">15 min flow</p>
+</div>
+</div>
+<div class="bg-primary/10 px-3 py-1 rounded-full">
+<span class="text-primary font-bold text-xs">+8 growth</span>
+</div>
+</div>
+<!-- Activity Item -->
+<div class="flex items-center justify-between p-4 bg-white dark:bg-white/5 rounded-xl shadow-sm border border-slate-100 dark:border-white/5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-emerald-50 dark:bg-emerald-900/20 flex items-center justify-center">
+<span class="material-icons text-emerald-500 text-sm">water_drop</span>
+</div>
+<div>
+<p class="font-semibold text-sm">Hydration Goal</p>
+<p class="text-xs text-slate-500">8 of 8 glasses</p>
+</div>
+</div>
+<div class="bg-primary/10 px-3 py-1 rounded-full">
+<span class="text-primary font-bold text-xs">+15 growth</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Milestones -->
+<section class="mt-12">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-sm font-semibold text-slate-600 dark:text-slate-400">Milestones</h3>
+<button class="text-xs font-semibold text-primary">View All</button>
+</div>
+<div class="flex gap-6 overflow-x-auto hide-scrollbar -mx-6 px-6 pb-4">
+<div class="flex flex-col items-center min-w-[56px] gap-2">
+<div class="w-14 h-14 rounded-full bg-yellow-100 dark:bg-yellow-900/30 flex items-center justify-center border-2 border-yellow-400">
+<span class="material-icons text-yellow-600">military_tech</span>
+</div>
+<span class="text-[10px] font-medium text-slate-500">First Leaf</span>
+</div>
+<div class="flex flex-col items-center min-w-[56px] gap-2">
+<div class="w-14 h-14 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center border-2 border-blue-400">
+<span class="material-icons text-blue-600">water_drop</span>
+</div>
+<span class="text-[10px] font-medium text-slate-500">Hydrator</span>
+</div>
+<div class="flex flex-col items-center min-w-[56px] gap-2">
+<div class="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center border-2 border-primary">
+<span class="material-icons text-primary">park</span>
+</div>
+<span class="text-[10px] font-medium text-slate-500">Sapling</span>
+</div>
+<div class="flex flex-col items-center min-w-[56px] gap-2">
+<div class="w-14 h-14 rounded-full bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center border-2 border-purple-400">
+<span class="material-icons text-purple-600">bolt</span>
+</div>
+<span class="text-[10px] font-medium text-slate-500">Energy</span>
+</div>
+<div class="flex flex-col items-center min-w-[56px] gap-2">
+<div class="w-14 h-14 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center border-2 border-dashed border-slate-300 dark:border-white/10 opacity-60">
+<span class="material-icons text-slate-400">lock</span>
+</div>
+<span class="text-[10px] font-medium text-slate-400">Locked</span>
+</div>
+<div class="flex flex-col items-center min-w-[56px] gap-2">
+<div class="w-14 h-14 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center border-2 border-dashed border-slate-300 dark:border-white/10 opacity-60">
+<span class="material-icons text-slate-400">lock</span>
+</div>
+<span class="text-[10px] font-medium text-slate-400">Locked</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Action Bar (Floating Style) -->
+<div class="fixed bottom-6 left-6 right-6 z-50">
+<button class="w-full bg-primary hover:bg-primary-dark text-white font-semibold py-4 rounded-full shadow-lg shadow-primary/30 flex items-center justify-center gap-2 transition-colors">
+<span class="material-icons text-sm">add_circle</span>
+<span>Add Daily Activity</span>
+</button>
+</div>
+</body></html>

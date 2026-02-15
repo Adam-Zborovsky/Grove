@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#059467", // Grove Green
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#0f231d",
+                        "earth": "#78350F",
+                        "sunbeam": "#F59E0B",
+                        "sky": "#0EA5E9",
+                        "content-text": "#1C1917",
+                        "subtle-text": "#57534E",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"],
+                        "serif": ["DM Serif Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .grainy-gradient {
+            background-color: #0EA5E9;
+            background-image: 
+                radial-gradient(at 100% 0%, #F59E0B 0%, transparent 50%),
+                radial-gradient(at 0% 100%, #78350F 0%, transparent 40%);
+            position: relative;
+        }
+        .grainy-gradient::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            opacity: 0.15;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased min-h-screen flex items-center justify-center p-0 m-0">
+<!-- iOS Phone Container -->
+<main class="relative w-full max-w-[402px] h-[874px] bg-white dark:bg-background-dark overflow-hidden shadow-2xl flex flex-col">
+<!-- Top 60%: Illustration Area -->
+<section class="h-[60%] w-full grainy-gradient relative flex items-end justify-center overflow-hidden">
+<!-- Stylized Sun Rays -->
+<div class="absolute top-[-10%] right-[-10%] w-64 h-64 bg-sunbeam/20 blur-[80px] rounded-full"></div>
+<!-- Garden Scene Placeholder / Abstract Vector Representation -->
+<div class="relative w-full h-full flex items-end justify-center">
+<!-- Soil Mound -->
+<div class="absolute bottom-0 w-[120%] h-24 bg-earth rounded-t-[100%]"></div>
+<!-- Person Planting (Simplified Composition) -->
+<div class="relative z-10 w-full h-full flex flex-col items-center justify-end pb-4">
+<img alt="Person gardening" class="w-full h-full object-cover mix-blend-multiply opacity-60" data-alt="A person kneeling in a garden planting a small green seedling in soil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQgr28HXj_paZFCJB1Hmo4pRcRu8-3I6-WGTYoCTujMtLNhWDDTGp8VKG7gqZoUw_qUyZs9pJwdmK9q2jc5kBttfVCe6Pq8g4ocE0Dw6A5kdniPfJFfx_53TtUgeKSbAAnWZA_eMUP5-hgNNZsJG9Ks20UXdV2kNrICLJB6QmWIOLiMEYeqP9YWoQrCaFVCH_mpJXsZ3VSieH09O5VJghKa-d9frLrFrk7A4q-WIdGDvE-QFJj8blLpVy3Gdu67hVIxgKkYy6bB5p0"/>
+<!-- Floating Seedling Icon Overlay -->
+<div class="absolute bottom-12 bg-white/90 backdrop-blur-sm p-4 rounded-xl shadow-lg border border-primary/20 flex flex-col items-center">
+<span class="material-icons text-primary text-4xl">eco</span>
+<div class="mt-2 w-8 h-1 bg-primary/20 rounded-full"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom 40%: Content Area -->
+<section class="h-[40%] bg-white dark:bg-background-dark px-8 pt-10 pb-12 flex flex-col items-center text-center">
+<!-- Headline -->
+<h1 class="font-serif text-[28px] leading-tight text-content-text dark:text-white max-w-[280px] mb-3">
+                Every garden starts with a single seed
+            </h1>
+<!-- Body Text -->
+<p class="text-[15px] leading-[22px] text-subtle-text dark:text-gray-400 max-w-[300px] mb-8">
+                Grove helps you grow every part of your life... one small daily act at a time.
+            </p>
+<!-- Buttons Container -->
+<div class="w-full space-y-3 mt-auto">
+<button class="w-full h-[52px] bg-primary hover:bg-primary/90 text-white font-semibold rounded-full shadow-lg shadow-primary/20 transition-all active:scale-[0.98]">
+                    Plant Your First Seed
+                </button>
+<button class="w-full py-3 text-primary font-semibold text-sm hover:underline active:opacity-70">
+                    I already have an account
+                </button>
+</div>
+<!-- Page Indicators -->
+<div class="flex gap-2.5 mt-8">
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-primary/20"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-primary/20"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-primary/20"></div>
+</div>
+</section>
+<!-- iOS Home Indicator -->
+<div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-gray-200 dark:bg-gray-800 rounded-full"></div>
+</main>
+</body></html>

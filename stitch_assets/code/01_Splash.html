@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grove - Splash Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#059467",
+                        "background-light": "#FEFDF8", // Adjusted to match user requirement while keeping theme naming
+                        "background-dark": "#0f231d",
+                        "leaf-light": "#34D399",
+                        "canopy-dark": "#064E3B",
+                        "honey-glow": "#FCD34D",
+                        "text-primary": "#1C1917",
+                        "text-secondary": "#57534E",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "serif": ["DM Serif Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FEFDF8; /* Fallback */
+        }
+        .glow-effect {
+            background: radial-gradient(circle, rgba(252, 211, 77, 0.08) 0%, rgba(252, 211, 77, 0) 70%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark overflow-hidden font-display">
+<!-- Splash Screen Container (Simulating iPhone dimensions) -->
+<div class="relative min-h-screen w-full flex flex-col items-center justify-center p-8">
+<!-- Subtle Honey Glow Background -->
+<div class="absolute inset-0 glow-effect pointer-events-none"></div>
+<!-- Main Content Wrapper -->
+<div class="z-10 flex flex-col items-center">
+<!-- Tree Cluster Illustration -->
+<div class="relative w-32 h-32 mb-10 flex items-end justify-center gap-1">
+<!-- Left Tree (Leaf Light) -->
+<div class="flex flex-col items-center">
+<div class="w-6 h-12 bg-leaf-light rounded-full mb-1"></div>
+<div class="w-1 h-3 bg-canopy-dark/10 rounded-full"></div>
+</div>
+<!-- Center Tree (Grove Green - Primary) -->
+<div class="flex flex-col items-center -mb-2">
+<div class="w-9 h-20 bg-primary rounded-full mb-1"></div>
+<div class="w-1.5 h-4 bg-canopy-dark/20 rounded-full"></div>
+</div>
+<!-- Right Tree (Canopy Dark) -->
+<div class="flex flex-col items-center">
+<div class="w-7 h-14 bg-canopy-dark rounded-full mb-1"></div>
+<div class="w-1 h-3 bg-canopy-dark/10 rounded-full"></div>
+</div>
+</div>
+<!-- Branding Section -->
+<div class="text-center">
+<h1 class="font-serif text-[42px] leading-none text-text-primary dark:text-white mb-2">
+                    Grove
+                </h1>
+<p class="text-text-secondary dark:text-primary/60 text-[14px] uppercase tracking-[0.15em] font-light">
+                    your living wellness garden
+                </p>
+</div>
+</div>
+<!-- Floating Decorative Elements (Organic feel) -->
+<div class="absolute top-1/4 -left-12 w-24 h-24 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute bottom-1/4 -right-12 w-32 h-32 bg-leaf-light/5 rounded-full blur-3xl"></div>
+<!-- Simple Bottom Indicator (iOS style) -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4">
+<div class="w-8 h-8 rounded-full border border-primary/10 flex items-center justify-center">
+<span class="material-icons text-primary/30 text-xs">
+<svg class="lucide lucide-leaf" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg>
+</span>
+</div>
+</div>
+</div>
+</body></html>

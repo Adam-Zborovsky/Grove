@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grove Onboarding: Final Reveal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#059467",
+              "background-light": "#f5f8f7",
+              "background-dark": "#0f231d",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans"],
+              "serif": ["DM Serif Display"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display min-h-screen overflow-hidden flex items-center justify-center">
+<!-- iOS Phone Mockup Container -->
+<div class="relative w-full max-w-[430px] h-screen max-h-[932px] bg-white overflow-hidden shadow-2xl md:rounded-[3rem] flex flex-col">
+<!-- Golden Hour Background Scene -->
+<div class="absolute inset-0 z-0 bg-gradient-to-b from-[#E0F2FE] to-[#FFF7ED]">
+<!-- Decorative Elements (Simulated Illustration) -->
+<div class="absolute bottom-1/3 left-0 right-0 h-1/2 flex items-end justify-center px-8 pb-12">
+<div class="relative w-full h-full flex items-end justify-around">
+<!-- Soil Mound -->
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[120%] h-24 bg-[#4A3728] rounded-[100%] opacity-20 blur-2xl"></div>
+<!-- Seedling 1: Oak -->
+<div class="relative flex flex-col items-center group">
+<img class="w-20 h-20 object-contain drop-shadow-md" data-alt="Small oak sapling growing from soil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3WnfaABg4ITR8KeC3vYkUABKL0tfrTMfieuxuLX3esRotrFkL8aQe-VnDloCIVifnTpktB0X3Mix-ObDfFPVa836EPS10ITOIAReiCcQRAJDDBAwMV0oRp5ZZZvZtrnp0jCzz2oaTXfbuLQo4UyacD4HjkLsW796xImeF4U5ZECnJ3SCPXQRuQkI7AUzasiFQz1ChlB61rEblFJFY-I1ZC-BOmg7USzS6_M6Rosc00OcWCVGCXa3CCi8wX58QGZM-prYExuCMr17M"/>
+<div class="mt-2 h-1 w-8 bg-black/5 rounded-full blur-sm"></div>
+</div>
+<!-- Seedling 2: Lavender (Center) -->
+<div class="relative flex flex-col items-center -translate-y-4">
+<img class="w-24 h-24 object-contain drop-shadow-lg" data-alt="Soft purple lavender sprout in soil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQJuPmwrXhqFkvAi5Z4YbUKmrqobuVs8tWRJgByWxXAkesH5x28DeQltepn4AKXU5EYuH1Kjz2ZnYppom9-OKuf3su1-e2uHOIjVV2irnDVC8fZtsVAwfkSkcOsG0E3nJlVEFYey2JPbnBHjvtkc8xHQWtGLEhm5wWoB1mH1EPbVD8EMSinRAxJHSuNxwXyJ7Wt0Hj7XaA7AAIGHdWr5W9PUZZSl0w8BqoUsPmsWFQ5vi4vRhza2cwoArZmbtgRuAhrypxHH5ZK0ws"/>
+<div class="mt-2 h-1.5 w-10 bg-black/5 rounded-full blur-sm"></div>
+<!-- Watering Can Nearby -->
+<div class="absolute -right-16 bottom-0">
+<img class="w-16 h-16 object-contain opacity-90" data-alt="Small vintage zinc watering can" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxlnUq4HGEtObu4Y5IU2KATk4euFbe-IbHZFAJcp6S8h9Q7jEXb-jPupoMChWVw-4bk-6GkhL6lP2pY-HattFpb4gerO_Q9T2URyXvv1zDAgSzyGVjpLCzudi2eKqFGjT11YIdCPzA5oG6cRvDSrBeaIS1cY6TXl1kT-ZfGAopzwQBE99E0u-5egtPLgLQddcTeojBKJMIY_6jN_YxO52dxJFdSQhuA19ZbltE3C06gi-QoOmoZXsEkmwuu-gjm-PzKQfFKnrmSIuO"/>
+</div>
+</div>
+<!-- Seedling 3: Moonflower -->
+<div class="relative flex flex-col items-center">
+<img class="w-20 h-20 object-contain drop-shadow-md" data-alt="Delicate moonflower bud ready to bloom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP5FEDhuiY-VwP6AH1hWMXVKkW7bsFrSx_El4DCJIpMDioWgzH2mYxazJnmPoxyuRzfOdsZzzTSNPwO0DUcSe4CgMRxMNvlWXyzpalWSu0-kPe1xpGeWZ3h5NM4QAXYI3Kj6PWxjSc5fRniAicWZQPqYCiZbh9sqw-E-teGoUClGJ7x4McjDboSbzWP8xDSOI6HM34fyAKDlyN2svSMaSfo6MSmDhWUXFT2I_LhI85owcTa5hojohCASW1FX4DMsFFf1WUn7ZIQVM0"/>
+<div class="mt-2 h-1 w-8 bg-black/5 rounded-full blur-sm"></div>
+</div>
+</div>
+</div>
+<!-- Sun Glow -->
+<div class="absolute top-1/4 right-[-10%] w-64 h-64 bg-orange-200/40 rounded-full blur-[100px]"></div>
+<div class="absolute top-1/3 left-[-10%] w-48 h-48 bg-blue-100/30 rounded-full blur-[80px]"></div>
+</div>
+<!-- Glass-morphism Overlay Card -->
+<div class="mt-auto relative z-10 glass-card rounded-t-xl px-8 pt-10 pb-12 flex flex-col items-center text-center shadow-[0_-10px_40px_rgba(0,0,0,0.05)]">
+<!-- Handle bar for visual iOS style -->
+<div class="w-12 h-1.5 bg-gray-300/50 rounded-full absolute top-4 left-1/2 -translate-x-1/2"></div>
+<h1 class="font-serif text-[28px] leading-tight text-gray-900 mb-4">
+                Your garden is planted
+            </h1>
+<p class="text-gray-600 leading-relaxed mb-10 max-w-[320px]">
+                These seedlings represent the seeds of your wellness journey. With daily care and patience, they will grow alongside you.
+            </p>
+<!-- Primary Action Button -->
+<button class="w-full bg-primary hover:opacity-90 transition-opacity text-white font-semibold py-4 px-8 rounded-full flex items-center justify-center gap-2 group shadow-lg shadow-primary/20">
+<span class="material-icons text-[20px] group-hover:rotate-12 transition-transform">auto_awesome</span>
+<span>Enter My Garden</span>
+</button>
+<!-- Disclaimer -->
+<p class="mt-6 text-[11px] text-gray-400 font-medium uppercase tracking-widest leading-none">
+                Terms of Service • Privacy Policy
+            </p>
+<!-- Page Indicators -->
+<div class="mt-8 flex gap-2">
+<div class="w-2 h-2 rounded-full bg-primary/20"></div>
+<div class="w-2 h-2 rounded-full bg-primary/20"></div>
+<div class="w-2 h-2 rounded-full bg-primary/20"></div>
+<div class="w-5 h-2 rounded-full bg-primary"></div>
+</div>
+<!-- iOS Home Indicator Spacing -->
+<div class="h-4"></div>
+</div>
+<!-- Status Bar Mockup (Internal) -->
+<div class="absolute top-0 left-0 right-0 h-11 px-8 flex justify-between items-center z-20 pointer-events-none">
+<div class="text-[15px] font-bold text-gray-800">9:41</div>
+<div class="flex items-center gap-1.5">
+<span class="material-icons text-[18px] text-gray-800">signal_cellular_alt</span>
+<span class="material-icons text-[18px] text-gray-800">wifi</span>
+<span class="material-icons text-[20px] text-gray-800">battery_full</span>
+</div>
+</div>
+</div>
+</body></html>

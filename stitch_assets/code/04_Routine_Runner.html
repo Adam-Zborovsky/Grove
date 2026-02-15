@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grove Active Routine Runner</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#09f654",
+                        "background-light": "#f5f8f6",
+                        "background-dark": "#102216",
+                        "surface-warm": "#F5F0E8",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"],
+                        "mono": ["JetBrains Mono"],
+                        "serif": ["DM Serif Display"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background: linear-gradient(135deg, #FEFDF8 0%, #ECFDF5 100%);
+            min-height: 100vh;
+        }
+        .timer-ring {
+            transform: rotate(-90deg);
+        }
+        .timer-circle {
+            stroke-dasharray: 440;
+            stroke-dashoffset: 110; /* Representing progress */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display text-emerald-950 flex flex-col items-center justify-between min-h-screen p-6">
+<!-- Header Section -->
+<header class="w-full max-w-md">
+<div class="flex items-center justify-between py-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white/50 backdrop-blur-sm text-emerald-950 hover:bg-white transition-colors">
+<span class="material-icons">close</span>
+</button>
+<div class="text-center">
+<h2 class="text-sm font-semibold tracking-wider uppercase text-emerald-900/60">Morning Bloom</h2>
+<p class="font-mono text-xs text-emerald-950 mt-0.5">3 of 6</p>
+</div>
+<div class="w-10"></div> <!-- Spacer for balance -->
+</div>
+<!-- Progress Bar -->
+<div class="w-full h-[3px] bg-emerald-100 rounded-full mt-2 overflow-hidden">
+<div class="h-full bg-primary w-1/2 rounded-full"></div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex flex-col items-center justify-center flex-grow w-full max-w-md space-y-8 py-10">
+<!-- Activity Icon -->
+<div class="w-[120px] h-[120px] bg-[#D1FAE5] rounded-full flex items-center justify-center shadow-sm">
+<span class="material-icons text-emerald-600 text-5xl">self_improvement</span>
+</div>
+<!-- Step Titles -->
+<div class="text-center space-y-3">
+<h1 class="font-serif text-3xl text-emerald-950">5-Minute Breathwork</h1>
+<p class="text-emerald-700/80 max-w-[280px] mx-auto leading-relaxed">
+                Inhale slowly through your nose, filling your lungs completely.
+            </p>
+</div>
+<!-- Circular Timer -->
+<div class="relative w-[160px] h-[160px] flex items-center justify-center">
+<svg class="timer-ring w-full h-full">
+<circle class="text-emerald-100" cx="80" cy="80" fill="transparent" r="70" stroke="currentColor" stroke-width="6"></circle>
+<circle class="text-primary timer-circle" cx="80" cy="80" fill="transparent" r="70" stroke="currentColor" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="font-mono text-3xl font-medium tracking-tighter text-emerald-950">3:42</span>
+</div>
+</div>
+<!-- Playback Controls -->
+<div class="flex items-center justify-center gap-8 pt-4">
+<button class="w-[44px] h-[44px] rounded-full bg-surface-warm flex items-center justify-center text-emerald-800 hover:scale-95 transition-transform">
+<span class="material-icons">skip_previous</span>
+</button>
+<button class="w-[64px] h-[64px] rounded-full bg-primary flex items-center justify-center text-emerald-950 shadow-lg shadow-primary/20 hover:scale-105 transition-transform">
+<span class="material-icons text-3xl">pause</span>
+</button>
+<button class="w-[44px] h-[44px] rounded-full bg-surface-warm flex items-center justify-center text-emerald-800 hover:scale-95 transition-transform">
+<span class="material-icons">skip_next</span>
+</button>
+</div>
+</main>
+<!-- Bottom Action -->
+<footer class="w-full max-w-md pb-4 pt-6">
+<button class="w-full py-5 bg-primary text-emerald-950 font-bold rounded-full text-lg shadow-xl shadow-primary/10 hover:brightness-105 active:scale-[0.98] transition-all">
+            Complete Step
+        </button>
+<!-- iOS Home Indicator Spacing -->
+<div class="h-2 w-32 bg-emerald-900/10 rounded-full mx-auto mt-8"></div>
+</footer>
+<!-- Background Decoration Images (Optional visuals for depth) -->
+<div class="fixed top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/10 blur-[100px] rounded-full -z-10"></div>
+<div class="fixed bottom-[-5%] right-[-5%] w-[30%] h-[30%] bg-emerald-200/20 blur-[80px] rounded-full -z-10"></div>
+</body></html>

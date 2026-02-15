@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=DM+Serif+Display&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#059467",
+            "background-light": "#FEFDF8",
+            "background-dark": "#0f231d",
+            "card-border": "#E7E5E4",
+            "text-main": "#1C1917",
+            "text-sub": "#57534E",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "sans-serif"],
+            "serif": ["DM Serif Display", "serif"],
+            "mono": ["JetBrains Mono", "monospace"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      -webkit-tap-highlight-color: transparent;
+      overscroll-behavior-y: contain;
+    }
+    .safe-area-bottom {
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-main min-h-screen flex flex-col items-center">
+<!-- Main Container (Mobile Viewport) -->
+<main class="w-full max-w-[430px] min-h-screen flex flex-col px-6 pt-16 pb-8 relative">
+<!-- Header Section -->
+<header class="text-center mb-10">
+<h1 class="font-serif text-[28px] leading-tight text-text-main dark:text-white mb-3">
+        When does your day bloom?
+      </h1>
+<p class="text-[14px] text-text-sub dark:text-primary/60 px-4 leading-relaxed">
+        We'll tailor your routines and reminders to match your natural energy levels throughout the day.
+      </p>
+</header>
+<!-- Rhythm Cards List -->
+<section class="flex-1 space-y-4">
+<!-- Card 1: Early Bird -->
+<div class="group relative flex flex-col items-start p-5 border border-card-border dark:border-primary/20 rounded-xl bg-white dark:bg-white/5 transition-all active:scale-[0.98]">
+<div class="flex items-center justify-between w-full mb-3">
+<div class="p-2 bg-background-light dark:bg-primary/10 rounded-full">
+<span class="material-icons text-primary text-2xl">wb_twilight</span>
+</div>
+<span class="font-mono text-[12px] bg-stone-100 dark:bg-stone-800 text-text-sub dark:text-primary/80 px-3 py-1 rounded-full">
+            5:00 – 6:30 AM
+          </span>
+</div>
+<h3 class="text-lg font-bold mb-1 dark:text-white">Early Bird</h3>
+<p class="text-sm text-text-sub dark:text-primary/40 leading-snug">
+          You thrive in the quiet stillness of the early morning light.
+        </p>
+</div>
+<!-- Card 2: Steady Riser (Selected State) -->
+<div class="group relative flex flex-col items-start p-5 border-2 border-primary rounded-xl bg-primary/[0.05] dark:bg-primary/10 transition-all active:scale-[0.98]">
+<!-- Selection Checkmark -->
+<div class="absolute -top-2 -right-2 bg-primary text-white rounded-full p-1 shadow-md">
+<span class="material-icons text-sm">check</span>
+</div>
+<div class="flex items-center justify-between w-full mb-3">
+<div class="p-2 bg-primary/20 rounded-full">
+<span class="material-icons text-primary text-2xl">wb_sunny</span>
+</div>
+<span class="font-mono text-[12px] bg-primary/10 text-primary px-3 py-1 rounded-full font-medium">
+            7:00 – 9:00 AM
+          </span>
+</div>
+<h3 class="text-lg font-bold mb-1 dark:text-white">Steady Riser</h3>
+<p class="text-sm text-text-sub dark:text-primary/40 leading-snug">
+          You prefer a consistent, balanced morning as the world wakes up.
+        </p>
+</div>
+<!-- Card 3: Night Owl -->
+<div class="group relative flex flex-col items-start p-5 border border-card-border dark:border-primary/20 rounded-xl bg-white dark:bg-white/5 transition-all active:scale-[0.98]">
+<div class="flex items-center justify-between w-full mb-3">
+<div class="p-2 bg-background-light dark:bg-primary/10 rounded-full">
+<span class="material-icons text-primary text-2xl">nights_stay</span>
+</div>
+<span class="font-mono text-[12px] bg-stone-100 dark:bg-stone-800 text-text-sub dark:text-primary/80 px-3 py-1 rounded-full">
+            9:00 – 11:00 AM
+          </span>
+</div>
+<h3 class="text-lg font-bold mb-1 dark:text-white">Night Owl</h3>
+<p class="text-sm text-text-sub dark:text-primary/40 leading-snug">
+          Your energy peaks later, making the most of the evening hours.
+        </p>
+</div>
+</section>
+<!-- Footer Controls -->
+<footer class="mt-8 safe-area-bottom">
+<!-- Progress Indicator -->
+<div class="flex justify-center items-center gap-2 mb-8">
+<div class="w-2 h-2 rounded-full bg-primary/20"></div>
+<div class="w-2 h-2 rounded-full bg-primary/20"></div>
+<div class="w-6 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-primary/20"></div>
+</div>
+<!-- Action Button -->
+<button class="w-full h-[52px] bg-primary hover:bg-primary/90 text-white font-semibold text-base rounded-full shadow-lg shadow-primary/20 flex items-center justify-center transition-all active:scale-[0.97]">
+        Continue
+      </button>
+</footer>
+<!-- Image for Visual Flourish (Nature/Garden context) -->
+<div class="absolute top-0 right-0 -z-10 opacity-10 dark:opacity-5 pointer-events-none overflow-hidden">
+<img alt="" class="w-48 h-48 rotate-12" data-alt="Abstract soft green botanical leaf patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYr0R8WQVV51kGHEucEL5NEbaLiI1DL3SMPaBOwZJfBEvO2g4XPz1Z4ildcdjy3SU100buy_MDaWEnK0p3D3kwjomz9ChuTrBsceckyGIoJYzve-odbHArR-Vk2I53M6It9FsDmjww8lWG2uP1sw3FMiCQx_a0uv9TTlaOLh0ODv-WN4E2Rv53q3V6H_9JVDBU1IP32Kds7vt1vFrKZoWAdTG7mxTUkYEPyWljczQ3Ny3Z42hkf3nmyIGDsyRsemuq02fU4x7BBYEx"/>
+</div>
+</main>
+</body></html>

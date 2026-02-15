@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grove Achievement Celebration</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#09f6ab",
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#10221c",
+                        "grove-gold": "#FCD34D",
+                        "grove-gold-dark": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"],
+                        "serif": ["DM Serif Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display min-h-screen flex items-center justify-center p-4">
+<!-- Modal Backdrop -->
+<div class="fixed inset-0 bg-[#1c1917]/80 backdrop-blur-sm flex items-center justify-center z-50">
+<!-- Celebration Container -->
+<div class="relative w-full max-w-[320px]">
+<!-- Floating Sparkles & Stars -->
+<div class="absolute -top-12 left-0 right-0 flex justify-center pointer-events-none">
+<div class="relative w-48 h-24">
+<span class="material-icons absolute top-4 left-4 text-grove-gold text-xl opacity-80">auto_awesome</span>
+<span class="material-icons absolute top-0 left-1/4 text-grove-gold-dark text-lg">star</span>
+<span class="material-icons absolute -top-4 left-1/2 -translate-x-1/2 text-grove-gold text-2xl">workspace_premium</span>
+<span class="material-icons absolute top-0 right-1/4 text-grove-gold-dark text-lg">star</span>
+<span class="material-icons absolute top-4 right-4 text-grove-gold text-xl opacity-80">auto_awesome</span>
+</div>
+</div>
+<!-- Achievement Card -->
+<div class="bg-white rounded-[24px] shadow-[0_20px_50px_rgba(0,0,0,0.3)] p-6 pt-16 flex flex-col items-center text-center relative">
+<!-- Badge (Absolute positioned to overlap top) -->
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 w-[100px] h-[100px] rounded-full p-[2px] bg-gradient-to-b from-grove-gold to-grove-gold-dark shadow-lg">
+<div class="w-full h-full rounded-full bg-gradient-to-br from-primary via-primary/80 to-emerald-600 flex items-center justify-center">
+<span class="material-icons text-white text-5xl">park</span>
+</div>
+</div>
+<!-- Text Content -->
+<div class="space-y-2 mb-6">
+<h1 class="font-serif text-[22px] text-zinc-900 leading-tight">Achievement Unlocked!</h1>
+<p class="text-primary font-semibold text-[16px] uppercase tracking-wide">Deep Roots</p>
+<p class="text-zinc-500 text-[14px] leading-relaxed px-2">
+                        You've completed 30 consecutive days of wellness habits. Your dedication is inspiring!
+                    </p>
+</div>
+<!-- Reward Section -->
+<div class="w-full bg-[#F5F0E8] rounded-xl p-4 mb-8 flex items-center gap-3 border border-[#EBE3D5]">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm">
+<span class="material-icons text-grove-gold-dark text-xl">water_drop</span>
+</div>
+<div class="text-left">
+<p class="text-[10px] uppercase font-bold text-zinc-400 tracking-wider">Reward Unlocked</p>
+<p class="text-[12px] font-semibold text-zinc-800">Golden Watering Can</p>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="w-full space-y-3">
+<button class="w-full bg-primary hover:bg-emerald-400 text-background-dark font-bold py-4 rounded-full transition-colors shadow-lg shadow-primary/20 flex items-center justify-center gap-2 group">
+                        Celebrate!
+                        <span class="material-icons text-xl group-hover:scale-110 transition-transform">celebration</span>
+</button>
+<button class="w-full bg-transparent text-zinc-400 hover:text-zinc-600 font-semibold py-2 rounded-full transition-colors text-sm flex items-center justify-center gap-1">
+<span class="material-icons text-lg">share</span>
+                        Share Achievement
+                    </button>
+</div>
+</div>
+<!-- Decorative Glow Behind Card -->
+<div class="absolute -inset-4 bg-primary/10 blur-3xl -z-10 rounded-full"></div>
+</div>
+<!-- Phone UI Elements (iOS Style Status Bar Mockup) -->
+<div class="absolute top-0 w-full p-6 flex justify-between items-center text-white/40 pointer-events-none">
+<span class="text-xs font-bold">9:41</span>
+<div class="flex gap-1.5 items-center">
+<span class="material-icons text-xs">signal_cellular_alt</span>
+<span class="material-icons text-xs">wifi</span>
+<span class="material-icons text-xs">battery_full</span>
+</div>
+</div>
+</div>
+<!-- Background Content Mockup (The App Behind the Modal) -->
+<div class="w-full max-w-md h-[800px] bg-background-light dark:bg-background-dark rounded-[3rem] overflow-hidden border-8 border-zinc-200 dark:border-zinc-800 shadow-2xl pointer-events-none opacity-20">
+<div class="p-8 space-y-6">
+<div class="flex justify-between items-center">
+<div class="w-12 h-12 rounded-full bg-primary/20"></div>
+<div class="w-32 h-6 bg-zinc-200 dark:bg-zinc-800 rounded-full"></div>
+</div>
+<div class="h-48 bg-zinc-100 dark:bg-zinc-900 rounded-3xl"></div>
+<div class="grid grid-cols-2 gap-4">
+<div class="h-32 bg-zinc-100 dark:bg-zinc-900 rounded-2xl"></div>
+<div class="h-32 bg-zinc-100 dark:bg-zinc-900 rounded-2xl"></div>
+</div>
+<div class="h-48 bg-zinc-100 dark:bg-zinc-900 rounded-3xl"></div>
+</div>
+</div>
+</body></html>

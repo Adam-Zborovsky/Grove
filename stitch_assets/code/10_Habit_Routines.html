@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grove Habit Routines</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#09f654",
+                        "background-light": "#FEFDF8", // Specified light theme
+                        "background-dark": "#102216",
+                        "surface-light": "#F5F0E8", // Specified suggested card surface
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FEFDF8;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .ios-notch {
+            height: 44px;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 min-h-screen flex flex-col font-display">
+<!-- Status Bar Spacer (iOS Style) -->
+<div class="ios-notch w-full"></div>
+<!-- Header Section -->
+<header class="px-6 py-4 flex justify-between items-center">
+<h1 class="text-[20px] font-bold tracking-tight">Routines</h1>
+<button class="w-10 h-10 rounded-full bg-primary/10 dark:bg-primary/20 flex items-center justify-center text-primary transition-transform active:scale-90">
+<span class="material-icons-round">add</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto px-6 pb-24">
+<!-- Active Routines Section -->
+<section class="mb-10">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-[15px] font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider">Active Routines</h2>
+</div>
+<div class="space-y-4">
+<!-- Card 1: Morning Bloom -->
+<div class="bg-white dark:bg-background-dark/50 border border-slate-100 dark:border-slate-800 rounded-xl overflow-hidden shadow-sm flex relative">
+<div class="w-1 bg-[#F59E0B]"></div>
+<div class="p-4 flex-1">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="text-lg font-bold">Morning Bloom</h3>
+<p class="text-xs text-slate-500">6 steps · ~25 min</p>
+</div>
+<button class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-background-dark shadow-lg shadow-primary/20 transition-transform active:scale-95">
+<span class="material-icons-round">play_arrow</span>
+</button>
+</div>
+<!-- Progress Dots -->
+<div class="flex gap-1.5 mb-4">
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-primary/30 border border-primary/40 relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1/2 bg-primary"></div>
+</div>
+<div class="w-2.5 h-2.5 rounded-full bg-slate-100 dark:bg-slate-800"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-slate-100 dark:bg-slate-800"></div>
+</div>
+<div class="flex gap-2">
+<span class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-[10px] font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">Body</span>
+<span class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-[10px] font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">Mind</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Focus Flow -->
+<div class="bg-white dark:bg-background-dark/50 border border-slate-100 dark:border-slate-800 rounded-xl overflow-hidden shadow-sm flex relative">
+<div class="w-1 bg-[#0EA5E9]"></div>
+<div class="p-4 flex-1">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-lg font-bold">Focus Flow</h3>
+<p class="text-xs text-slate-500">4 steps · ~45 min</p>
+</div>
+<button class="w-10 h-10 border-2 border-slate-100 dark:border-slate-800 rounded-full flex items-center justify-center text-slate-400">
+<span class="material-icons-round">play_arrow</span>
+</button>
+</div>
+<div class="flex gap-2">
+<span class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-[10px] font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">Learn</span>
+<span class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-[10px] font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">Create</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Evening Wind-Down (Dimmed) -->
+<div class="bg-white/60 dark:bg-background-dark/30 border border-slate-100/50 dark:border-slate-800/50 rounded-xl overflow-hidden shadow-sm flex relative opacity-70">
+<div class="w-1 bg-[#8B5CF6]"></div>
+<div class="p-4 flex-1">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-lg font-bold text-slate-400">Evening Wind-Down</h3>
+<p class="text-xs text-slate-400 flex items-center gap-1">
+<span class="material-icons-round text-[14px]">schedule</span> 8:30 PM
+                                </p>
+</div>
+<div class="w-10 h-10 rounded-full flex items-center justify-center text-slate-300">
+<span class="material-icons-round">lock_clock</span>
+</div>
+</div>
+<div class="flex gap-2">
+<span class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-[10px] font-semibold uppercase tracking-wide text-slate-400">Mind</span>
+<span class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-[10px] font-semibold uppercase tracking-wide text-slate-400">Rest</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Suggested Section -->
+<section>
+<h2 class="text-[15px] font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-4">Suggested For You</h2>
+<div class="flex overflow-x-auto gap-4 no-scrollbar -mx-6 px-6">
+<!-- Suggested Card 1 -->
+<div class="flex-shrink-0 w-64 bg-surface-light dark:bg-slate-800/50 p-5 rounded-xl border border-slate-200 dark:border-slate-700/50">
+<div class="w-12 h-12 bg-white dark:bg-slate-900 rounded-lg flex items-center justify-center mb-4">
+<span class="material-icons-round text-primary">psychology</span>
+</div>
+<h4 class="text-base font-bold mb-1">Deep Work Sprint</h4>
+<p class="text-sm text-slate-500 mb-4 line-clamp-2">Maximize focus with these high-intensity cognitive habits.</p>
+<button class="w-full py-2 bg-white dark:bg-slate-900 rounded-lg text-sm font-semibold flex items-center justify-center gap-2 border border-slate-100 dark:border-slate-700">
+<span class="material-icons-round text-[18px]">add</span>
+                        Add Routine
+                    </button>
+</div>
+<!-- Suggested Card 2 -->
+<div class="flex-shrink-0 w-64 bg-surface-light dark:bg-slate-800/50 p-5 rounded-xl border border-slate-200 dark:border-slate-700/50">
+<div class="w-12 h-12 bg-white dark:bg-slate-900 rounded-lg flex items-center justify-center mb-4">
+<span class="material-icons-round text-primary">nature_people</span>
+</div>
+<h4 class="text-base font-bold mb-1">Gratitude Walk</h4>
+<p class="text-sm text-slate-500 mb-4 line-clamp-2">Connect with nature while building a thankful mindset.</p>
+<button class="w-full py-2 bg-white dark:bg-slate-900 rounded-lg text-sm font-semibold flex items-center justify-center gap-2 border border-slate-100 dark:border-slate-700">
+<span class="material-icons-round text-[18px]">add</span>
+                        Add Routine
+                    </button>
+</div>
+<!-- Suggested Card 3 -->
+<div class="flex-shrink-0 w-64 bg-surface-light dark:bg-slate-800/50 p-5 rounded-xl border border-slate-200 dark:border-slate-700/50">
+<div class="w-12 h-12 bg-white dark:bg-slate-900 rounded-lg flex items-center justify-center mb-4">
+<span class="material-icons-round text-primary">self_improvement</span>
+</div>
+<h4 class="text-base font-bold mb-1">Morning Stillness</h4>
+<p class="text-sm text-slate-500 mb-4 line-clamp-2">A quiet start to ground your energy for the day.</p>
+<button class="w-full py-2 bg-white dark:bg-slate-900 rounded-lg text-sm font-semibold flex items-center justify-center gap-2 border border-slate-100 dark:border-slate-700">
+<span class="material-icons-round text-[18px]">add</span>
+                        Add Routine
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-xl border-t border-slate-100 dark:border-slate-800 px-8 pb-8 pt-4">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<button class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500">
+<span class="material-icons-round text-[26px]">home</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-icons-round text-[26px]">view_agenda</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Routines</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 relative">
+<span class="material-icons-round text-[26px]">local_florist</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Garden</span>
+<div class="absolute top-0 right-0 w-2 h-2 bg-primary rounded-full ring-2 ring-white dark:ring-background-dark"></div>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500">
+<span class="material-icons-round text-[26px]">person_outline</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Profile</span>
+</button>
+</div>
+<!-- iOS Home Indicator -->
+<div class="w-32 h-1.5 bg-slate-200 dark:bg-slate-800 rounded-full mx-auto mt-6"></div>
+</nav>
+</body></html>

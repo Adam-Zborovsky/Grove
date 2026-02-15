@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grove Journal: Classic Serif Variant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=JetBrains+Mono:wght@400;500&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#09f6ab",
+                        "background-light": "#FEFDF8",
+                        "background-dark": "#10221c",
+                        "grove-gold": "#FFFBEB",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"],
+                        "serif": ["DM Serif Display", "serif"],
+                        "mono": ["JetBrains Mono"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FEFDF8;
+        }
+        .writing-area {
+            font-family: 'DM Serif Display', serif;
+            line-height: 1.6;
+            font-size: 1.25rem;
+        }
+        .ios-notch {
+            height: 44px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 antialiased min-h-screen">
+<div class="ios-notch w-full"></div>
+<header class="sticky top-0 z-30 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 py-4 flex items-center justify-between border-b border-primary/10">
+<button class="w-10 h-10 flex items-center justify-start text-slate-500 hover:text-primary transition-colors">
+<span class="material-icons-round">arrow_back_ios</span>
+</button>
+<div class="flex flex-col items-center">
+<span class="font-mono text-[10px] uppercase tracking-widest text-slate-400 mb-0.5">Entry Date</span>
+<h1 class="font-semibold text-slate-800 dark:text-white">February 15, 2026</h1>
+</div>
+<button class="bg-primary text-background-dark font-bold px-5 py-2 rounded-full text-sm hover:opacity-90 transition-all shadow-lg shadow-primary/20">
+            Save
+        </button>
+</header>
+<main class="max-w-md mx-auto px-6 pt-6 pb-32">
+<div class="flex items-center justify-between bg-primary/5 dark:bg-primary/10 border border-primary/10 rounded-2xl px-5 py-3 mb-8">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-yellow-100 flex items-center justify-center text-yellow-600">
+<span class="material-icons-round text-xl">light_mode</span>
+</div>
+<div>
+<p class="text-[10px] text-slate-400 font-medium uppercase tracking-tight">Current Mood</p>
+<p class="font-bold text-slate-700 dark:text-slate-200">Good</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-[10px] text-slate-400 font-medium uppercase tracking-tight">Energy</p>
+<p class="font-mono font-medium text-primary">7/10</p>
+</div>
+</div>
+<div class="bg-grove-gold dark:bg-yellow-900/20 border border-yellow-200/50 dark:border-yellow-700/30 rounded-2xl p-6 mb-6 relative overflow-hidden">
+<div class="absolute -right-4 -top-4 opacity-10">
+<span class="material-icons-round text-8xl text-yellow-600">auto_awesome</span>
+</div>
+<div class="flex items-start gap-4 relative z-10">
+<span class="material-icons-round text-yellow-600 dark:text-yellow-400">auto_awesome</span>
+<p class="italic text-yellow-900 dark:text-yellow-100 font-medium leading-relaxed font-serif">
+                    "What's one small thing that brought you joy today?"
+                </p>
+</div>
+</div>
+<div class="writing-area mb-8">
+<div class="relative">
+<div class="w-full bg-transparent focus:outline-none min-h-[300px] text-slate-700 dark:text-slate-300">
+                    The steam from my morning mug curled lazily into the garden air, a quiet dance before the rest of the world stirred. I sat there for a long while, simply feeling the warmth of the ceramic against my palms.
+                    <br/><br/>
+                    There's a specific kind of peace found in a coffee ritual when no one is watching and nothing is pressing. The garden was still draped in dew, and for those twenty minutes, I wasn't a professional or a person with a to-do list; I was just a witness to the morning. 
+                    <br/><br/>
+                    It was a small, bitter-sweet joy that anchored my entire day.
+                </div>
+<span class="inline-block w-0.5 h-6 bg-primary animate-pulse align-middle ml-1"></span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-8">
+<div class="flex items-center gap-2 bg-primary text-background-dark px-4 py-2 rounded-full text-[10px] font-bold uppercase tracking-wider">
+<span class="material-icons-round text-sm">psychology</span>
+                Mind
+            </div>
+<div class="flex items-center gap-2 bg-primary/20 text-primary border border-primary/20 px-4 py-2 rounded-full text-[10px] font-bold uppercase tracking-wider">
+<span class="material-icons-round text-sm">groups</span>
+                Connect
+            </div>
+<button class="flex items-center justify-center w-8 h-8 rounded-full border border-dashed border-slate-300 text-slate-400 hover:border-primary hover:text-primary transition-all">
+<span class="material-icons-round text-sm">add</span>
+</button>
+</div>
+<div class="rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800 mb-8">
+<img alt="Steaming mug in a garden" class="w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw85J-RjITvzJi_zNaGTetNIwvYQudsDZvMRWoAqYeUeI772YdU7UFNsT5YN-D55v30xRzTt1SJPLs7DTFy8ohpbitAup4B5V59aWHXyheyznptTF6gw6Ojups73gHUz_jj4t45hLkHazasXZPnAsIzg1LjxoO2m5Zv-9TBaUngNfdNJwIv0e6fRU7qgUevE8jO9Xoq55IjnMamYV1vvTw2GPPxNEm2kORmYYexBXl8ccYvitgvYcJLhFfWZhXSIcmSbD_gtfUj9m0"/>
+</div>
+</main>
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 w-[90%] max-w-sm bg-white dark:bg-slate-900 shadow-2xl shadow-primary/10 border border-slate-100 dark:border-slate-800 rounded-full px-6 py-4 flex items-center justify-between z-50">
+<button class="text-slate-400 hover:text-primary transition-colors flex flex-col items-center gap-1">
+<span class="material-icons-round">format_size</span>
+</button>
+<div class="w-px h-6 bg-slate-100 dark:bg-slate-800"></div>
+<button class="text-slate-400 hover:text-primary transition-colors flex flex-col items-center gap-1">
+<span class="material-icons-round">add_photo_alternate</span>
+</button>
+<div class="w-px h-6 bg-slate-100 dark:bg-slate-800"></div>
+<button class="text-slate-400 hover:text-primary transition-colors flex flex-col items-center gap-1">
+<span class="material-icons-round">label_important</span>
+</button>
+<div class="w-px h-6 bg-slate-100 dark:bg-slate-800"></div>
+<button class="text-primary flex items-center justify-center bg-primary/10 w-10 h-10 rounded-full hover:bg-primary hover:text-white transition-all">
+<span class="material-icons-round">refresh</span>
+</button>
+</div>
+
+</body></html>

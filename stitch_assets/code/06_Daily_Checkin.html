@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grove Daily Check-In: Organic Variant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=DM+Serif+Display&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#059669",
+                        "background-light": "#FEFDF8",
+                        "surface-light": "#F5F0E8",
+                        "accent-purple": "#8B5CF6",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"],
+                        "serif": ["DM Serif Display"],
+                        "mono": ["JetBrains Mono"]
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .leaf-radius-1 {
+                border-radius: 40px 100px 40px 100px;
+            }
+            .leaf-radius-2 {
+                border-radius: 100px 40px 100px 40px;
+            }
+            .organic-blob {
+                border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+            }
+            .hide-scrollbar::-webkit-scrollbar {
+                display: none;
+            }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light font-display text-slate-800 antialiased min-h-screen">
+<header class="fixed top-0 left-0 right-0 bg-background-light/90 backdrop-blur-md z-50 px-6 py-4 flex items-center justify-between">
+<div class="w-10"></div>
+<h1 class="font-serif text-xl text-center text-slate-900">Daily Check-In</h1>
+<button class="text-sm font-semibold text-slate-400 hover:text-primary transition-colors">Skip</button>
+</header>
+<main class="pt-20 pb-40 px-6 max-w-md mx-auto space-y-10">
+<div class="relative flex flex-col items-center justify-center pt-8 pb-4">
+<div class="absolute inset-0 bg-primary/5 organic-blob scale-150 -z-10 blur-xl"></div>
+<div class="relative w-64 h-64 flex items-center justify-center">
+<img alt="Watering can and seedling" class="w-full h-full object-contain filter drop-shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSs3rJVdQ_cfZCb4JRDhq89X5ijZm8xfXFctsNgTiiSS8zMWkNZMYKzHtW2i_pU-5j3R4JjOYDrfFMlTSFA7ueEquArjAHmy5XOCtldZR0SASgyqm5tSM7bfLYLxkYEEjnJb1GjPjB8D467kqTBJkdImvzf-LTymTb91qyXBVG0yPmsoN7BI7WnNyf6QZumrfmBJty0XZAirnCSTVVKaIFtEdyWqApREPHCDxEr2WbYkQwCwGeHRSrLx7f6vS9Qxlzrr96UbYZwTrN"/>
+</div>
+<p class="text-center font-serif text-slate-500 italic mt-2">Nurture your inner garden</p>
+</div>
+<section class="bg-white p-8 leaf-radius-1 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-primary/5">
+<h2 class="text-lg font-bold mb-8 text-slate-900">How are you feeling?</h2>
+<div class="flex justify-between items-center px-2">
+<button class="flex flex-col items-center gap-2 group">
+<span class="text-3xl opacity-40 group-hover:opacity-100 transition-all">✨</span>
+<span class="text-[9px] uppercase tracking-[0.15em] font-bold text-slate-400">Radiant</span>
+</button>
+<button class="flex flex-col items-center gap-2 group relative">
+<div class="absolute -inset-3 bg-primary/10 rounded-full scale-110"></div>
+<span class="text-3xl">😊</span>
+<span class="text-[9px] uppercase tracking-[0.15em] font-bold text-primary">Good</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<span class="text-3xl opacity-40 group-hover:opacity-100 transition-all">😐</span>
+<span class="text-[9px] uppercase tracking-[0.15em] font-bold text-slate-400">Okay</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<span class="text-3xl opacity-40 group-hover:opacity-100 transition-all">😔</span>
+<span class="text-[9px] uppercase tracking-[0.15em] font-bold text-slate-400">Low</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<span class="text-3xl opacity-40 group-hover:opacity-100 transition-all">😫</span>
+<span class="text-[9px] uppercase tracking-[0.15em] font-bold text-slate-400">Struggling</span>
+</button>
+</div>
+</section>
+<section class="bg-white p-8 leaf-radius-2 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-primary/5">
+<div class="flex justify-between items-end mb-8">
+<h2 class="text-lg font-bold text-slate-900">How's your energy?</h2>
+<div class="flex items-baseline gap-1">
+<span class="font-serif text-3xl text-primary leading-none">7</span>
+<span class="text-xs font-bold text-slate-400">/10</span>
+</div>
+</div>
+<div class="flex justify-between gap-1 mb-2">
+<span class="material-symbols-outlined text-primary text-2xl fill-1">sunny</span>
+<span class="material-symbols-outlined text-primary text-2xl fill-1">sunny</span>
+<span class="material-symbols-outlined text-primary text-2xl fill-1">sunny</span>
+<span class="material-symbols-outlined text-primary text-2xl fill-1">sunny</span>
+<span class="material-symbols-outlined text-primary text-2xl fill-1">sunny</span>
+<span class="material-symbols-outlined text-primary text-2xl fill-1">sunny</span>
+<span class="material-symbols-outlined text-primary text-2xl fill-1">sunny</span>
+<span class="material-symbols-outlined text-slate-200 text-2xl">sunny</span>
+<span class="material-symbols-outlined text-slate-200 text-2xl">sunny</span>
+<span class="material-symbols-outlined text-slate-200 text-2xl">sunny</span>
+</div>
+<div class="flex justify-between mt-4 px-1 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+<span>Resting</span>
+<span>Vibrant</span>
+</div>
+</section>
+<section class="bg-white p-8 leaf-radius-1 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-primary/5">
+<h2 class="text-lg font-bold mb-6 text-slate-900">How did you sleep?</h2>
+<div class="flex gap-2 mb-8">
+<button class="flex-1 py-3 text-[10px] font-bold text-slate-400 border border-slate-100 rounded-full tracking-wider">POORLY</button>
+<button class="flex-1 py-3 text-[10px] font-bold bg-accent-purple text-white rounded-full shadow-lg shadow-accent-purple/20 tracking-wider">OKAY</button>
+<button class="flex-1 py-3 text-[10px] font-bold text-slate-400 border border-slate-100 rounded-full tracking-wider">GREAT</button>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center mb-1">
+<span class="text-xs font-bold text-slate-500 uppercase tracking-wider">Duration</span>
+<span class="font-mono text-lg text-slate-900">7.5 <span class="text-xs text-slate-400">hrs</span></span>
+</div>
+<div class="relative h-8 bg-surface-light rounded-full overflow-hidden flex items-center px-1">
+<div class="h-6 bg-accent-purple/30 rounded-full w-[70%] flex items-center justify-end px-3">
+<div class="w-4 h-4 bg-accent-purple rounded-full shadow-sm"></div>
+</div>
+</div>
+<div class="flex justify-between text-[9px] font-mono text-slate-400">
+<span>0h</span>
+<span>4h</span>
+<span>8h</span>
+<span>12h</span>
+</div>
+</div>
+</section>
+<section class="bg-white p-8 rounded-[40px] shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-primary/5">
+<h2 class="text-lg font-bold mb-4 text-slate-900">Anything on your mind?</h2>
+<textarea class="w-full h-32 bg-surface-light rounded-2xl border-none focus:ring-2 focus:ring-primary/20 text-slate-700 placeholder-slate-400 p-5 resize-none italic" placeholder="The soil of the mind is ready..."></textarea>
+</section>
+</main>
+<div class="fixed bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-background-light via-background-light to-transparent">
+<button class="w-full bg-primary text-white font-bold py-5 rounded-full flex items-center justify-center gap-3 shadow-xl shadow-primary/30 hover:brightness-110 active:scale-[0.98] transition-all">
+<span class="material-icons-round">water_drop</span>
+            Water Your Garden
+        </button>
+<div class="h-4"></div>
+</div>
+
+</body></html>
